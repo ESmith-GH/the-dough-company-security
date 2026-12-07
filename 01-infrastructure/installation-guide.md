@@ -30,3 +30,5 @@ After making sure everything was correct, I then used the package manager APT to
 Using the following commands: sudo apt update & sudo apt upgrade -y
 
 I then rebooted my server and checked for any remaining updates. I didn’t have any, so I shut the server down again and took my first snapshot of the server in VirtualBox and named it Fresh Ubuntu install.
+
+Find examples of evidence of code in (screenshots/02-install-evidence.png)
