@@ -24,6 +24,8 @@ Apply the MITRE ATT&CK framework.
 Document findings and remediation.
 
 ## Stage 1 - Ubuntu Server Infrastructure
+Build Ubuntu server and establish working enviroment. 
+
 Server: pizza-server-01
 
 OS: Ubuntu Server
@@ -38,7 +40,7 @@ Virtualisation: Oracle Virtual Box
 
 40GB Virtual Disk
 
-### Initial Objectives
+### Objectives
 Install Ubuntu Server
 
 Configure server hostname
@@ -53,3 +55,22 @@ Initial snapshot
 
 ### Stage Status
 Complete
+
+## Stage 2 - Initial security assessment
+Investigate the state of sercurity of the server before any hardening.
+
+### Objectives
+Open port inventory.
+
+Running services inventory.
+
+User and group inventory.
+
+Firewall status.
+
+Initial vulnerability assessment.
+
+Identified security risks.
+
+### Stage Status
+Open port inventory
